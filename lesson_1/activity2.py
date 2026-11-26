@@ -1,3 +1,3 @@
-name='nithin'
-age=9
-print(name)
+q1="Nithin"
+print(q1[::-1])
+
