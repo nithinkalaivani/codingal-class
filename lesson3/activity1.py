@@ -1,8 +1,9 @@
-number=float(input("Enter the number: "))
-print(number)
-if number>0:
-    print("It is a positive number")
-elif number<0:
-    print("It is a negative number")
+q1=int(input("enter a number"))
+if q1<0:
+    print("Negative")
+elif q1>0:
+    print("Positive")
+elif q1==0:
+    print("Zero")
 else:
-    print("Neutral")
+    print("Enter a valid Number")
