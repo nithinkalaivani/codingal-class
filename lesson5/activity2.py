@@ -1,13 +1,12 @@
-def absolute_value(num):
+a=10
+b=12
+c=12
+print(not(a>b))
+a="car"
+b="jug"
 
-    if num >= 0:
-        return num
-    else:
-        return -num
-
-
-print("Absolute Value of 89 :", absolute_value(89))
-
-print("Absolute Value of -189 :", absolute_value(-189))
-
+if not(a==b):
+    print("a and b is not equal")
+else:
+    print("a and b are equal")
 
